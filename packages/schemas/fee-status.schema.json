@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fee-status.schema.json",
+  "title": "Fee Status",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "householdId": { "type": "string" },
+    "periodId": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["paid", "unpaid", "partial"]
+    },
+    "amountPaid": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": ["householdId", "periodId", "status", "amountPaid"]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "name": "lokawarga-core",
+  "private": true,
+  "description": "Core domain logic and schemas for Lokawarga (local-first, PII-safe)",
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "ajv": "^8.12.0",
+    "ajv-formats": "^3.0.1",
+    "fake-indexeddb": "^6.2.5",
+    "jsdom": "^27.3.0",
+    "vitest": "^1.5.0"
+  }
+}

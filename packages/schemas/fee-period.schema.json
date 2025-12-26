@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fee-period.schema.json",
+  "title": "Fee Period",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "periodId": {
+      "type": "string",
+      "description": "e.g. 2025-09"
+    },
+    "feeId": {
+      "type": "string"
+    },
+    "totalHouseholds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "dueDate": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": ["periodId", "feeId", "totalHouseholds"]
+}

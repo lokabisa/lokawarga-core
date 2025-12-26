@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Package manager
+.pnpm-store/
+
+# Test & coverage output
+coverage/
+
+# Build artifacts (if any package adds build later)
+dist/
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/

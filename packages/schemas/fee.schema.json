@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fee.schema.json",
+  "title": "Fee Definition",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "feeId": { "type": "string" },
+    "name": { "type": "string" },
+    "amount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "period": {
+      "type": "string",
+      "enum": ["monthly", "once"]
+    },
+    "components": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "required": ["feeId", "name", "amount", "period"]
+}

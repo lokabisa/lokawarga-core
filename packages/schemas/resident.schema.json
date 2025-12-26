@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "residentId": {
+      "type": "string"
+    },
+    "householdId": {
+      "type": "string"
+    },
+    "ageGroup": {
+      "type": "string",
+      "enum": ["balita", "anak", "remaja", "dewasa", "lansia"]
+    }
+  },
+  "required": ["residentId", "householdId"],
+  "additionalProperties": false
+}

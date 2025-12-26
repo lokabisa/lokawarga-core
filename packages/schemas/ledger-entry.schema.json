@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ledger-entry.schema.json",
+  "title": "Ledger Entry",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "entryId": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": ["income", "expense"]
+    },
+    "category": { "type": "string" },
+    "amount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "note": { "type": "string" },
+    "date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": ["entryId", "type", "category", "amount", "date"]
+}

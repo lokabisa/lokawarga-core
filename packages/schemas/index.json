@@ -1,0 +1,12 @@
+{
+  "schemas": [
+    "community.schema.json",
+    "household.schema.json",
+    "resident.schema.json",
+    "fee.schema.json",
+    "fee-period.schema.json",
+    "fee-status.schema.json",
+    "ledger-entry.schema.json",
+    "fund-allocation.schema.json"
+  ]
+}

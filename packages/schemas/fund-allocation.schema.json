@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fund-allocation.schema.json",
+  "title": "Fund Allocation",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "category": { "type": "string" },
+    "percentage": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    }
+  },
+  "required": ["category", "percentage"]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "household.schema.json",
+  "title": "Household",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "householdId": {
+      "type": "string"
+    },
+    "houseLabel": {
+      "type": "string",
+      "description": "Local label like No.12 / Blok C-03"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["menetap", "kontrak", "kosong"]
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "required": ["householdId", "houseLabel", "status"]
+}
